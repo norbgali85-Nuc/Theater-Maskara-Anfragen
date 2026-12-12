@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ihre Nachricht ist bei uns angekommen! | Theater Maskara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --guinness-bg: #16070B;
+      --guinness-ruby: #280B13;
+      --guinness-ruby-glow: rgba(98, 22, 42, 0.34);
+      --guinness-card: #210A11;
+      --guinness-border: rgba(236, 226, 208, 0.16);
+
+      --foam-top: #EDE4D3;
+      --foam-bottom: #DFD4BF;
+      --foam-ink: #231216;
+      --foam-muted: #593E44;
+      --foam-white: #F4ECE0;
+      --foam-sub: rgba(244, 236, 224, 0.78);
+
+      --orange-main: #D46A1E;
+      --orange-deep: #A94D0E;
+      --orange-soft: #FFF5DC;
+      --teal-dark: #155E63;
+      --teal-deep: #0E4347;
+      --teal-soft: #E5F1F2;
+
+      --btn-main: #B22826;
+      --btn-hover: #8F1E1C;
+      --cream: #FFFFFF;
+      --ink: #1F2422;
+      --muted: #5A615E;
+      --white: #FFFFFF;
+      --gold-soft: #FFF1B8;
+
+      --radius: 18px;
+      --page-max: 980px;
+      --fs-body: 0.98rem;
+      --fs-small: 0.86rem;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scrollbar-gutter: stable; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--guinness-bg);
+      background-image:
+        radial-gradient(ellipse 80% 48% at 50% 0%, var(--guinness-ruby-glow) 0%, transparent 72%),
+        linear-gradient(180deg, var(--guinness-ruby) 0%, var(--guinness-bg) 52%, #110508 100%);
+      color: var(--foam-white);
+      font-size: var(--fs-body);
+      line-height: 1.55;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+      text-wrap: pretty;
+    }
+
+    h1, h2, h3, p { orphans: 2; widows: 2; }
+    h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; line-height: 1.22; font-weight: 700; text-wrap: balance; }
+
+    .nowrap-keep { white-space: nowrap; }
+
+    .container {
+      width: 100%;
+      max-width: var(--page-max);
+      margin: 0 auto;
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+    @media (min-width: 640px) {
+      .container {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+      }
+    }
+
+    /* Kopfbereich wie index.html */
+    .enter-top {
+      background: linear-gradient(180deg, var(--foam-top) 0%, var(--foam-bottom) 100%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+      border-radius: 0 0 22px 22px;
+      padding: 0.95rem 1.25rem 1.05rem;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .enter-logo-link {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      text-decoration: none;
+    }
+
+    .enter-logo-img {
+      max-width: 340px;
+      max-height: 132px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    main {
+      flex: 1;
+      padding: 2rem 0 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    /* Hero-Überschrift direkt auf dem Rubin-Hintergrund wie "Wo sehen wir uns?" */
+    .danke-hero {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 1.75rem;
+    }
+
+    .danke-hero h1 {
+      font-size: clamp(1.85rem, 5vw, 2.65rem);
+      color: var(--foam-white);
+      letter-spacing: -0.01em;
+      text-shadow: 0 2px 16px rgba(0, 0, 0, 0.45);
+    }
+
+    /* Bestätigungskarte im Stil der choice-card */
+    .confirm-card {
+      background: var(--cream);
+      color: var(--ink);
+      border-radius: var(--radius);
+      padding: 1.65rem 1.45rem;
+      border: 2px solid var(--orange-main);
+      border-top: 7px solid var(--orange-main);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.48), 0 0 0 1px rgba(212, 106, 30, 0.18);
+    }
+    @media (min-width: 640px) {
+      .confirm-card {
+        padding: 1.95rem 2rem;
+      }
+    }
+
+    .confirm-card.theme-weiherhaus {
+      border-color: var(--teal-dark);
+      border-top-color: var(--teal-dark);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.48), 0 0 0 1px rgba(21, 94, 99, 0.2);
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.25rem 0.68rem;
+      border-radius: 999px;
+      background: var(--orange-soft);
+      color: var(--orange-deep);
+      margin-bottom: 0.75rem;
+    }
+
+    .theme-weiherhaus .status-badge {
+      background: var(--teal-soft);
+      color: var(--teal-deep);
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    .confirm-lead {
+      font-size: 1rem;
+      color: var(--ink);
+      margin-bottom: 0.95rem;
+    }
+
+    .confirm-note {
+      background: #F8F5EE;
+      border-left: 4px solid var(--orange-main);
+      border-radius: 0 10px 10px 0;
+      padding: 0.8rem 1rem;
+      font-size: var(--fs-small);
+      color: var(--muted);
+      margin-bottom: 1.4rem;
+    }
+
+    .theme-weiherhaus .confirm-note {
+      background: var(--teal-soft);
+      border-left-color: var(--teal-dark);
+      color: var(--teal-deep);
+    }
+
+    .confirm-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn-main {
+      min-height: 48px;
+      border-radius: 11px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.74rem 1.3rem;
+      background: var(--btn-main);
+      color: var(--white);
+      transition: background 0.15s ease;
+    }
+    .btn-main:hover {
+      background: var(--btn-hover);
+    }
+
+    .theme-weiherhaus .btn-main {
+      background: var(--teal-dark);
+    }
+    .theme-weiherhaus .btn-main:hover {
+      background: var(--teal-deep);
+      color: var(--gold-soft);
+    }
+
+    .btn-ghost {
+      min-height: 48px;
+      border-radius: 11px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.93rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.74rem 1.2rem;
+      background: transparent;
+      color: var(--ink);
+      border: 1.5px solid rgba(31, 36, 34, 0.22);
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-ghost:hover {
+      background: #F4EFE6;
+      border-color: rgba(31, 36, 34, 0.4);
+    }
+
+    /* Kompakter Theaterbüro-Kasten wie index.html */
+    .office-strip {
+      margin-top: 1.15rem;
+      background: var(--guinness-card);
+      border: 1px solid var(--guinness-border);
+      border-radius: 14px;
+      padding: 0.85rem 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.9rem;
+      flex-wrap: wrap;
+      text-align: center;
+      font-size: var(--fs-small);
+      color: var(--foam-sub);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .office-avatar-wrap {
+      position: relative;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.2rem;
+      flex-shrink: 0;
+    }
+
+    .office-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 20%;
+      border: 2px solid var(--foam-bottom);
+      flex-shrink: 0;
+    }
+
+    .office-info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.18rem;
+      align-items: center;
+    }
+    @media (min-width: 640px) {
+      .office-info {
+        align-items: flex-start;
+        text-align: left;
+      }
+    }
+
+    .office-title {
+      font-weight: 700;
+      color: var(--foam-white);
+    }
+
+    .office-channels {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 0.65rem;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .office-strip a {
+      color: var(--foam-white);
+      font-weight: 700;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(244, 236, 224, 0.38);
+    }
+    .office-strip a:hover {
+      border-bottom-color: var(--foam-white);
+    }
+
+    /* Footer wie index.html */
+    footer {
+      background: linear-gradient(180deg, var(--foam-top) 0%, var(--foam-bottom) 100%);
+      border-top: 1px solid rgba(255, 255, 255, 0.55);
+      border-radius: 20px 20px 0 0;
+      padding: 1.15rem 1rem 1.25rem;
+      text-align: center;
+      font-size: var(--fs-small);
+      color: var(--foam-ink);
+      margin-top: 1.75rem;
+      box-shadow: 0 -10px 26px rgba(0, 0, 0, 0.42);
+    }
+
+    footer a, footer button.footer-link-btn {
+      color: var(--foam-ink);
+      text-decoration: none;
+      font-weight: 700;
+      background: none;
+      border: none;
+      font: inherit;
+      cursor: pointer;
+      padding: 0;
+    }
+    footer a:hover, footer button.footer-link-btn:hover {
+      color: var(--btn-main);
+      text-decoration: underline;
+    }
+
+    /* Modal wie index.html */
+    .legal-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 140;
+      background: rgba(8, 3, 5, 0.82);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .legal-card {
+      width: 100%;
+      max-width: 640px;
+      max-height: 86vh;
+      overflow-y: auto;
+      background: var(--cream);
+      color: var(--ink);
+      border-radius: 18px;
+      padding: 1.5rem;
+      border-top: 6px solid var(--guinness-ruby);
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.55);
+    }
+    .legal-card h2 { color: var(--guinness-ruby); font-size: 1.35rem; margin-bottom: 0.65rem; }
+    .legal-card h3 { color: var(--ink); font-size: 1rem; margin: 1rem 0 0.35rem; }
+    .legal-card p { font-size: var(--fs-small); line-height: 1.55; margin-bottom: 0.55rem; }
+    .legal-close {
+      margin-top: 1rem;
+      width: 100%;
+      min-height: 44px;
+      border: none;
+      border-radius: 10px;
+      background: var(--btn-main);
+      color: var(--white);
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .legal-close:hover { background: var(--btn-hover); }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="enter-top">
+      <a href="index.html" class="enter-logo-link" aria-label="Theater Maskara Start">
+        <img src="maskara-logo-frei-gleich.png" alt="Theater Maskara Logo" class="enter-logo-img" onerror="this.style.display='none'">
+      </a>
+    </div>
+  </div>
+
+  <main class="container">
+    <section class="danke-hero">
+      <h1 id="danke-titel">Ihre Nachricht ist bei uns angekommen!</h1>
+    </section>
+
+    <section class="confirm-card" id="confirm-card" aria-live="polite">
+      <span class="status-badge">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span id="status-label">Anfrage eingegangen</span>
+      </span>
+
+      <p class="confirm-lead" id="danke-text">
+        Wir prüfen Ihren Termin- oder Platzwunsch und melden uns zeitnah persönlich bei Ihnen.
+      </p>
+
+      <div class="confirm-note" id="danke-hinweis">
+        Falls sich bei Ihren Planungen kurzfristig etwas ändert oder Sie noch eine Ergänzung haben, genügt ein kurzer Anruf oder eine E-Mail.
+      </div>
+
+      <div class="confirm-actions">
+        <a href="schule.html" class="btn-main" id="btn-zurueck">Zurück zur Übersicht →</a>
+        <a href="index.html" class="btn-ghost">Zur Startauswahl</a>
+      </div>
+    </section>
+
+    <div class="office-strip">
+      <div class="office-avatar-wrap">
+        <img src="norbert-profil.jpg" alt="Norbert Galiger" class="office-avatar" onerror="this.style.display='none'">
+      </div>
+      <div class="office-info">
+        <span class="office-title">Der direkte Weg ins Theaterbüro · Norbert Galiger</span>
+        <div class="office-channels">
+          <span>Mo–Fr 9–14 Uhr</span>
+          <span>·</span>
+          <a href="tel:+4985422415" class="nowrap-keep">08542 / 2415</a>
+          <span>·</span>
+          <a href="mailto:info@theater-maskara.de" class="nowrap-keep">info@theater-maskara.de</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="container">
+    <footer>
+      <p>
+        <a href="schule.html" id="footer-school">An Schulen</a> ·
+        <a href="boerse.html">Weiherhaus Theater</a> ·
+        <button type="button" class="footer-link-btn" data-open-legal>Impressum &amp; Datenschutz</button>
+      </p>
+    </footer>
+  </div>
+
+  <div class="legal-modal hidden" id="legal-modal" role="dialog" aria-modal="true" aria-labelledby="legal-title">
+    <div class="legal-card">
+      <h2 id="legal-title">Impressum &amp; Datenschutz</h2>
+      <h3>Angaben gemäß § 5 DDG</h3>
+      <p>
+        <strong>Theater Maskara GbR</strong><br>
+        Hintermarkt 9 · 94496 Ortenburg<br>
+        Telefon: <span class="nowrap-keep">08542 / 2415</span> · E-Mail: <span class="nowrap-keep">info@theater-maskara.de</span>
+      </p>
+      <h3>Datenschutz &amp; Cookies</h3>
+      <p>
+        Ihre Angaben aus den Formularen werden ausschließlich zur Bearbeitung Ihrer Termin-, Rückruf- oder Platzanfrage verwendet. Werbe-, Tracking- oder Analyse-Cookies setzen wir nicht ein.
+      </p>
+      <button type="button" class="legal-close" id="legal-close">Schließen</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var typ = (params.get('typ') || '').toLowerCase();
+
+      var card = document.getElementById('confirm-card');
+      var statusLabel = document.getElementById('status-label');
+      var titelEl = document.getElementById('danke-titel');
+      var textEl = document.getElementById('danke-text');
+      var hinweisEl = document.getElementById('danke-hinweis');
+      var btnZurueck = document.getElementById('btn-zurueck');
+
+      if (typ === 'rueckruf') {
+        statusLabel.textContent = 'Rückruf vorgemerkt';
+        titelEl.textContent = 'Wir rufen Sie gerne zurück!';
+        textEl.textContent =
+          'Ihre Nummer und Ihr Anliegen liegen vor. Sobald das Telefon frei ist, melden wir uns wie gewünscht bei Ihnen.';
+        hinweisEl.textContent =
+          'Wenn Sie uns vorab schon Stück, ungefähren Zeitraum oder Gruppengröße per E-Mail schicken möchten, hilft uns das bei der Vorbereitung.';
+        btnZurueck.textContent = 'Zurück zur Schul- & Stückübersicht →';
+        btnZurueck.href = 'schule.html';
+      } else if (typ === 'boerse' || typ === 'weiherhaus') {
+        card.classList.add('theme-weiherhaus');
+        statusLabel.textContent = 'Platzanfrage erfasst';
+        titelEl.textContent = 'Ihre Anfrage zum Weiherhaus Theater ist da!';
+        textEl.textContent =
+          'Wir schauen direkt in den aktuellen Spielplan und die freien Plätze in Ortenburg und geben Ihnen rasch Rückmeldung.';
+        hinweisEl.textContent =
+          'Gerade bei geteilten Vorstellungen oder kleineren Gruppen lohnt sich ein schneller Blick auf freie Restplätze – wir melden uns verbindlich bei Ihnen.';
+        btnZurueck.textContent = 'Zurück zu den freien Plätzen →';
+        btnZurueck.href = 'boerse.html';
+      } else if (typ === 'termin') {
+        statusLabel.textContent = 'Terminanfrage erfasst';
+        titelEl.textContent = 'Ihre Terminanfrage ist bei uns angekommen!';
+        textEl.textContent =
+          'Wir prüfen Ihre Angaben zu Stück, Wunschzeitraum und Rahmenbedingungen und erstellen Ihnen ein passendes Angebot bzw. einen Terminvorschlag.';
+        hinweisEl.textContent =
+          'Falls noch Fragen zu Bühne, Raumgröße oder Ablauf offen sind, klären wir das gerne unkompliziert telefonisch oder per E-Mail.';
+        btnZurueck.textContent = 'Zurück zur Schul- & Stückübersicht →';
+        btnZurueck.href = 'schule.html';
+      }
+
+      var modal = document.getElementById('legal-modal');
+      var closeBtn = document.getElementById('legal-close');
+
+      function openLegal() {
+        if (modal) modal.classList.remove('hidden');
+      }
+
+      function closeLegal() {
+        if (modal) modal.classList.add('hidden');
+      }
+
+      document.addEventListener('click', function (e) {
+        if (e.target.closest('[data-open-legal]')) {
+          e.preventDefault();
+          openLegal();
+        } else if (e.target.id === 'legal-modal' || e.target.closest('#legal-close')) {
+          closeLegal();
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeLegal();
+      });
+
+      if (closeBtn) closeBtn.addEventListener('click', closeLegal);
+    })();
+  </script>
+
+</body>
+</html>
