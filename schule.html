@@ -286,25 +286,6 @@
     }
     .btn-primary:hover { background: var(--btn-hover); }
 
-    .btn-secondary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      background: var(--orange-main);
-      color: var(--white);
-      text-decoration: none;
-      font-family: inherit;
-      font-weight: 700;
-      font-size: 0.86rem;
-      min-height: 42px;
-      padding: 0.55rem 1rem;
-      border-radius: 10px;
-      border: none;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-    .btn-secondary:hover { background: var(--orange-deep); }
-
     .slider-header {
       display: flex;
       align-items: center;
@@ -475,20 +456,6 @@
 
     @media (min-width: 640px) {
       .wh-slider-card { flex: 0 0 300px; }
-    }
-
-    .wh-card-badge {
-      position: absolute;
-      top: 0.85rem;
-      right: 0.85rem;
-      background: var(--wh-teal);
-      color: var(--white);
-      font-size: 0.68rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      padding: 0.2rem 0.6rem;
-      border-radius: 999px;
     }
 
     .wh-card-icon {
@@ -848,23 +815,11 @@
       box-shadow: var(--info-shadow);
     }
 
-    .fruehbucher-row { display: flex; gap: 0.6rem; align-items: stretch; flex-wrap: wrap; }
-    .fruehbucher-row input[type="text"] { flex: 1 1 220px; }
-
     .fruehbucher-status {
-      margin-top: 0.45rem;
       font-size: var(--fs-small);
       font-weight: 400;
       color: var(--info-ink);
       line-height: 1.48;
-    }
-
-    .fruehbucher-hint {
-      margin-top: 0.3rem;
-      font-size: var(--fs-xs);
-      font-weight: 400;
-      color: var(--info-ink);
-      line-height: 1.45;
     }
 
     .price-split {
@@ -1008,57 +963,6 @@
       align-items: center;
       gap: 0.25rem;
     }
-    .avatar-placeholder-tag {
-      font-size: 0.66rem;
-      font-weight: 700;
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
-      color: var(--info-ink);
-      background: rgba(255, 255, 255, 0.72);
-      border: 1px dashed rgba(71, 37, 8, 0.35);
-      border-radius: 999px;
-      padding: 0.08rem 0.45rem;
-      line-height: 1.25;
-    }
-    .profile-placeholder-note {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-      margin-bottom: 0.85rem;
-      padding: 0.65rem 0.95rem;
-      background: var(--info-bg);
-      border: 1px dashed var(--info-border);
-      border-radius: var(--info-radius);
-      font-size: var(--fs-xs);
-      color: var(--info-ink);
-    }
-    .profile-placeholder-note-left {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-    }
-    .profile-placeholder-mini {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      object-fit: cover;
-      object-position: center 20%;
-      border: 1.5px solid var(--orange-main);
-      flex-shrink: 0;
-    }
-    .profile-placeholder-badge {
-      font-size: 0.68rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      padding: 0.14rem 0.5rem;
-      border-radius: 999px;
-      background: rgba(212, 106, 30, 0.14);
-      color: var(--orange-deep);
-    }
-
     .contact-avatar {
       width: 84px;
       height: 84px;
@@ -1094,66 +998,7 @@
         border-radius: 16px 16px 0 0;
         padding: 1.15rem 0.9rem 1.25rem;
       }
-      .contact-avatar-wrap {
-      position: relative;
-      flex-shrink: 0;
-      display: inline-flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 0.25rem;
-    }
-    .avatar-placeholder-tag {
-      font-size: 0.66rem;
-      font-weight: 700;
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
-      color: var(--info-ink);
-      background: rgba(255, 255, 255, 0.72);
-      border: 1px dashed rgba(71, 37, 8, 0.35);
-      border-radius: 999px;
-      padding: 0.08rem 0.45rem;
-      line-height: 1.25;
-    }
-    .profile-placeholder-note {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-      margin-bottom: 0.85rem;
-      padding: 0.65rem 0.95rem;
-      background: var(--info-bg);
-      border: 1px dashed var(--info-border);
-      border-radius: var(--info-radius);
-      font-size: var(--fs-xs);
-      color: var(--info-ink);
-    }
-    .profile-placeholder-note-left {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-    }
-    .profile-placeholder-mini {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      object-fit: cover;
-      object-position: center 20%;
-      border: 1.5px solid var(--orange-main);
-      flex-shrink: 0;
-    }
-    .profile-placeholder-badge {
-      font-size: 0.68rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      padding: 0.14rem 0.5rem;
-      border-radius: 999px;
-      background: rgba(212, 106, 30, 0.14);
-      color: var(--orange-deep);
-    }
-
-    .contact-avatar { width: 72px; height: 72px; }
+      .contact-avatar { width: 72px; height: 72px; }
     }
     footer a, footer button.footer-link-btn {
       color: var(--gold-soft);
@@ -1326,9 +1171,9 @@
 
         <article class="wh-slider-card">
           <div class="wh-card-icon"><img src="InstaProfil.jpg" alt="Theater Maskara Weiherhaus Theater" loading="lazy"></div>
-          <h3 class="wh-card-title">Eine Vorstellung im Weihenraus Theater?</h3>
+          <h3 class="wh-card-title">Eine Vorstellung im Weiherhaus Theater?</h3>
           <div class="wh-card-meta">Kamm 15 C · 94496 Ortenburg</div>
-          <p class="wh-card-desc">Kommen Sie zu uns ins Weiherhaus Theater – ideal für einzelne Klassen und Gruppen ab der Vorschule. Das Haus bietet 180 Plätze für Kinder Hier gibt es offene Termine zum Dazubuchen, oder Sie fragen einen eigenen Termin an</p>
+          <p class="wh-card-desc">Kommen Sie zu uns ins Weiherhaus Theater – ideal für einzelne Klassen und Gruppen ab der Vorschule. Das Haus bietet 180 Plätze für Kinder. Hier gibt es offene Termine zum Dazubuchen, oder Sie fragen einen eigenen Termin an.</p>
           <a href="boerse.html" class="btn-wh-card">→ ins Weiherhaus Theater</a>
         </article>
       </div>
@@ -1358,7 +1203,7 @@
           <input type="hidden" id="calc-gruppenpreis-input" name="gruppenpreis" value="">
           <input type="hidden" id="calc-aufschlag-input" name="aufschlag_zweite_vorstellung" value="">
           <input type="hidden" id="calc-rabatt-input" name="aktionsrabatt" value="">
-          <input type="hidden" id="calc-fruehbucher-rabatt-input" name="fruehbucher_wiederholungsbucher_nachlass" value="">
+          <input type="hidden" id="calc-fruehbucher-rabatt-input" name="fruehbucher_nachlass" value="">
           <input type="hidden" id="calc-fruehbucher-rechnung-input" name="fruehbucher_status" value="">
           <input type="hidden" id="calc-stufe-input" name="preisstufe" value="">
           <input type="hidden" id="calc-perkind-input" name="preis_pro_kind" value="">
@@ -1401,11 +1246,11 @@
                     <span class="receipt-val" id="row-surcharge">—</span>
                   </div>
                   <div class="receipt-row hidden" id="row-discount-wrap">
-                    <span class="receipt-label" id="row-discount-label">Aktionsrabatt<small>Januar, September oder Oktober</small></span>
+                    <span class="receipt-label" id="row-discount-label">Aktionsmonat-Rabatt<small>Januar, September oder Oktober</small></span>
                     <span class="receipt-val" id="row-discount">−50 €</span>
                   </div>
                   <div class="receipt-row hidden" id="row-fruehbucher-wrap">
-                    <span class="receipt-label" id="row-fruehbucher-label">Frühbucher-Bonus<small id="row-fruehbucher-sub">Buchung fürs nächste Schuljahr</small></span>
+                    <span class="receipt-label" id="row-fruehbucher-label">Frühbucher-Vorteil<small id="row-fruehbucher-sub">darauffolgendes Schuljahr</small></span>
                     <span class="receipt-val" id="row-fruehbucher">−61 €</span>
                   </div>
                 </div>
@@ -1426,7 +1271,7 @@
                 <ul class="info-list" style="margin-top:0.65rem;">
                   <li><strong>Kein Aufwand für Sie:</strong> 2 Stunden vor Beginn bauen wir bei Ihnen alles auf (viele Bühnenvorhänge, Licht- und Tontechnik, Live-Musikinstrumente, verschiedenste Requisiten &amp; viele handgefertigte Ledermasken).</li>
                   <li><strong>Endpreis ohne Vorkasse:</strong> Alles inklusive (Anfahrt, Technik, Aufbau, Spesen). Zahlung per Rechnung/Überweisung nach dem Spieltag.</li>
-                  <li id="info-zweite-vorstellung"><strong>2 Vorstellungen an einem Tag:</strong> +0,60 € /Kind für jedes Märchen-Solostück bzw. +1,30 € /Kind für das Trio-Masken-Singspiel "Die Zauberflöte".</li>
+                  <li id="info-zweite-vorstellung"><strong>2 Vorstellungen an einem Tag:</strong> +0,60 € /Kind für jedes Märchen-Solostück bzw. +1,30 € /Kind für das Trio-Masken-Singspiel „Die Zauberflöte“.</li>
                 </ul>
               </div>
             </div>
@@ -1491,7 +1336,6 @@
             <label for="erinnerung">Im nächsten Schuljahr per E-Mail erinnern (jederzeit widerrufbar).</label>
           </div>
 
-
           <div class="contact-footer-note">
             <div class="contact-avatar-wrap">
               <img src="norbert-profil.jpg" alt="Norbert Galiger" class="contact-avatar" onerror="this.style.display='none'">
@@ -1503,7 +1347,7 @@
             </div>
           </div>
 
-<button type="submit" class="btn-primary" style="width:100%">Unverbindliche Anfrage senden</button>
+          <button type="submit" class="btn-primary" style="width:100%">Unverbindliche Anfrage senden</button>
         </form>
 
         <form id="form-rueckruf" name="rueckruf-anforderung" method="POST" action="/danke.html?typ=rueckruf" data-netlify="true" data-netlify-honeypot="bot-field" class="hidden">
@@ -1556,7 +1400,6 @@
             <textarea id="rr-anmerkungen" name="anmerkungen" disabled></textarea>
           </div>
 
-
           <div class="contact-footer-note">
             <div class="contact-avatar-wrap">
               <img src="norbert-profil.jpg" alt="Norbert Galiger" class="contact-avatar" onerror="this.style.display='none'">
@@ -1568,7 +1411,7 @@
             </div>
           </div>
 
-<button type="submit" class="btn-primary" style="width:100%">Rückruf anfordern</button>
+          <button type="submit" class="btn-primary" style="width:100%">Rückruf anfordern</button>
         </form>
       </div>
     </section>
@@ -1688,6 +1531,20 @@
       var rrFbHiddenInput = document.getElementById('rr-fruehbucher-rechnung-input');
       var fbSubEl = document.getElementById('row-fruehbucher-sub');
 
+      // Offizielle bayerische Ferien (erster Sommerferientag bis letzter Pfingstferientag)
+      // Schlüssel = Schuljahr-Startjahr (z. B. 2027 für Schuljahr 2027/28 -> Buchungsfenster ab Sommerferien-Start 2026 bis Pfingstferien-Ende 2027)
+      var BAYERN_FRUEHBUCHER_FENSTER = {
+        2027: { start: '2026-08-03', end: '2027-05-28' },
+        2028: { start: '2027-08-02', end: '2028-06-16' },
+        2029: { start: '2028-07-31', end: '2029-06-01' }
+      };
+
+      function parseIsoMidday(isoStr) {
+        var parts = (isoStr || '').split('-');
+        if (parts.length < 3) return null;
+        return new Date(parseInt(parts[0], 10), parseInt(parts[1], 10) - 1, parseInt(parts[2], 10), 12, 0, 0);
+      }
+
       function getEasterSunday(year) {
         var a = year % 19;
         var b = Math.floor(year / 100);
@@ -1706,94 +1563,83 @@
         return new Date(year, month - 1, day, 12, 0, 0);
       }
 
-      function getFruehbucherStichtag(year) {
-        var easter = getEasterSunday(year);
-        var stichtag = new Date(easter.getTime());
-        // Pfingstmontag = Ostersonntag + 50 Tage; 2. Freitag nach den Pfingstferien = Pfingstmontag + 25 Tage
-        stichtag.setDate(stichtag.getDate() + 75);
-        return stichtag;
+      function getFensterForTargetSchoolYear(targetSyStart) {
+        if (BAYERN_FRUEHBUCHER_FENSTER[targetSyStart]) {
+          return {
+            startDate: parseIsoMidday(BAYERN_FRUEHBUCHER_FENSTER[targetSyStart].start),
+            endDate: parseIsoMidday(BAYERN_FRUEHBUCHER_FENSTER[targetSyStart].end)
+          };
+        }
+        // Fallback ab 2030: Sommerferien-Start im Vorjahr ca. Anfang August, Pfingstferien-Ende im Zieljahr (Pfingstmontag + 12 Tage)
+        var startFallback = new Date(targetSyStart - 1, 7, 1, 12, 0, 0);
+        var pentecostMonday = new Date(getEasterSunday(targetSyStart).getTime());
+        pentecostMonday.setDate(pentecostMonday.getDate() + 50);
+        var endFallback = new Date(pentecostMonday.getTime());
+        endFallback.setDate(endFallback.getDate() + 12);
+        return { startDate: startFallback, endDate: endFallback };
       }
 
       function getSchuljahrStartJahr(dateObj) {
+        // Schuljahr in Bayern beginnt nach den Sommerferien (ab September; August gehört zum vorherigen Schuljahr)
         var m = dateObj.getMonth() + 1;
         return m >= 9 ? dateObj.getFullYear() : (dateObj.getFullYear() - 1);
       }
 
-      function formatDateDe(dateObj) {
-        return String(dateObj.getDate()).padStart(2, '0') + '.' +
-          String(dateObj.getMonth() + 1).padStart(2, '0') + '.' +
-          dateObj.getFullYear();
+      function formatSchoolYear(syStart) {
+        return syStart + '/' + String(syStart + 1).slice(-2);
       }
 
       function evaluateFruehbucher(dateValue) {
-        var currentSyStart = getSchuljahrStartJahr(now);
-        var nextSyStart = currentSyStart + 1;
-        var nextSyLabel = nextSyStart + '/' + String(nextSyStart + 1).slice(-2);
-        var stichtag = getFruehbucherStichtag(nextSyStart);
         var todayMid = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12, 0, 0);
+        var currentSyStart = getSchuljahrStartJahr(todayMid);
+        var nextSyStart = currentSyStart + 1;
 
-        if (!dateValue) {
+        var targetDate = parseIsoMidday(dateValue);
+        if (!targetDate) {
           return {
             hasDate: false,
             applies: false,
-            nextSyLabel: nextSyLabel,
-            stichtagStr: formatDateDe(stichtag)
+            targetSyLabel: '',
+            nextSyLabel: formatSchoolYear(nextSyStart)
           };
         }
 
-        var parts = dateValue.split('-');
-        if (parts.length < 3) {
-          return {
-            hasDate: false,
-            applies: false,
-            nextSyLabel: nextSyLabel,
-            stichtagStr: formatDateDe(stichtag)
-          };
-        }
-
-        var targetDate = new Date(parseInt(parts[0], 10), parseInt(parts[1], 10) - 1, parseInt(parts[2], 10), 12, 0, 0);
         var targetSyStart = getSchuljahrStartJahr(targetDate);
-        var targetSyLabel = targetSyStart + '/' + String(targetSyStart + 1).slice(-2);
-        var isNextSchoolYear = targetSyStart >= nextSyStart;
-        var isBeforeDeadline = todayMid <= stichtag;
+        var isNextSchoolYear = targetSyStart === nextSyStart;
+        var fenster = getFensterForTargetSchoolYear(targetSyStart);
+        var bookingInWindow = todayMid >= fenster.startDate && todayMid <= fenster.endDate;
 
         return {
           hasDate: true,
-          applies: isNextSchoolYear && (targetSyStart > nextSyStart || isBeforeDeadline),
+          applies: isNextSchoolYear && bookingInWindow,
           isNextSchoolYear: isNextSchoolYear,
-          isBeforeDeadline: isBeforeDeadline,
-          targetSyLabel: targetSyLabel,
-          nextSyLabel: nextSyLabel,
-          stichtagStr: formatDateDe(stichtag)
+          bookingInWindow: bookingInWindow,
+          targetSyLabel: formatSchoolYear(targetSyStart),
+          nextSyLabel: formatSchoolYear(nextSyStart)
         };
       }
 
       function syncFruehbucherStatus(fbEval) {
         var statusText = fbEval.applies
-          ? ('Frühbucher-Bonus (-61 €) für Schuljahr ' + fbEval.targetSyLabel)
-          : 'Kein Frühbucher-Bonus';
+          ? ('Frühbucher-Vorteil (−61 €) für Schuljahr ' + fbEval.targetSyLabel)
+          : 'Kein Frühbucher-Vorteil';
         if (fbHiddenInput) fbHiddenInput.value = statusText;
         if (rrFbHiddenInput) rrFbHiddenInput.value = statusText;
-        if (fbSubEl) {
-          fbSubEl.textContent = 'Schuljahr ' + (fbEval.targetSyLabel || fbEval.nextSyLabel);
-        }
+
         if (!fbBoxEl || !fbStatusEl) return;
 
-        if (!fbEval.hasDate) {
+        // Nur anzeigen, wenn der Frühbucher-Vorteil tatsächlich greift
+        if (!fbEval.hasDate || !fbEval.applies) {
           fbBoxEl.classList.add('hidden');
           fbStatusEl.innerHTML = '';
           return;
         }
 
-        fbBoxEl.classList.remove('hidden');
-        var frist = fbEval.isBeforeDeadline ? ' bei Buchung bis zum ' + fbEval.stichtagStr : '';
-        if (fbEval.applies) {
-          fbStatusEl.innerHTML = '<strong>Frühbucher-Bonus aktiv (−61 €)</strong> für Ihren Wunschtermin im Schuljahr ' + fbEval.targetSyLabel + '. Kombinierbar mit den 50 € in den Aktionsmonaten.';
-        } else if (!fbEval.isNextSchoolYear) {
-          fbStatusEl.innerHTML = '<strong>Hinweis:</strong> Im laufenden Schuljahr gibt es keinen Frühbucher-Bonus. Für ' + fbEval.nextSyLabel + ' erhalten Sie 61 € Nachlass' + (frist || ' nicht mehr, für spätere Schuljahre schon') + '.';
-        } else {
-          fbStatusEl.innerHTML = '<strong>Hinweis:</strong> Die Frühbucherfrist für ' + fbEval.targetSyLabel + ' ist abgelaufen. Für spätere Schuljahre gilt der Bonus.';
+        if (fbSubEl) {
+          fbSubEl.textContent = 'Schuljahr ' + fbEval.targetSyLabel;
         }
+        fbBoxEl.classList.remove('hidden');
+        fbStatusEl.innerHTML = '<strong>Frühbucher-Vorteil aktiv (−61 €)</strong> für Ihre Aufführung im Schuljahr ' + fbEval.targetSyLabel + '. Kombinierbar mit den Aktionsmonaten (−50 €).';
       }
 
       var track = document.getElementById('slide-track');
@@ -2160,11 +2006,11 @@
         var gesamt = zwischensumme - rabattGesamt;
 
         if (discountWrapEl) {
-          discountWrapEl.classList.toggle('hidden', !hasAktion);
+          discountWrapEl.classList.toggle('hidden', rabattAktion <= 0);
           if (discountEl) discountEl.textContent = '−' + rabattAktion + ' €';
         }
         if (fbWrapEl) {
-          fbWrapEl.classList.toggle('hidden', !hasFruehbucher);
+          fbWrapEl.classList.toggle('hidden', rabattFruehbucher <= 0);
           if (fbValEl) fbValEl.textContent = '−' + rabattFruehbucher + ' €';
         }
 
@@ -2219,11 +2065,11 @@
         if (gInput) gInput.value = gruppenpreisGerundet + ' €';
         if (aInput) aInput.value = aufschlagGerundet + ' €';
         if (rInput) rInput.value = rabattAktion > 0 ? ('-' + rabattAktion + ' €') : '0 €';
-        if (fInput) fInput.value = hasFruehbucher ? ('-' + rabattFruehbucher + ' € (Schuljahr ' + fbEval.targetSyLabel + ')') : '0 €';
+        if (fInput) fInput.value = rabattFruehbucher > 0 ? ('-' + rabattFruehbucher + ' € (Schuljahr ' + fbEval.targetSyLabel + ')') : '0 €';
         if (sInput) {
           var teile = [isMindestgage ? 'Mindestgage' : (vorst === 2 ? '2 Vorstellungen' : '1 Vorstellung')];
           if (rabattAktion > 0) teile.push('Aktionsmonat (-' + rabattAktion + ' €)');
-          if (hasFruehbucher) teile.push('Frühbucher-Bonus (-' + rabattFruehbucher + ' €)');
+          if (rabattFruehbucher > 0) teile.push('Frühbucher-Vorteil (-' + rabattFruehbucher + ' €)');
           if (preisT2 !== null) teile.push('Preis Wunschtermin 2: ' + preisT2 + ' €');
           sInput.value = teile.join(' + ');
         }
@@ -2397,3 +2243,504 @@
 
 </body>
 </html>
+```[cite: 3]
+
+---
+
+### `index.html` (mit bereinigten `</ul>`-Tags)
+
+```html
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Theater Maskara | Wo sehen wir uns?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --guinness-bg: #16070B;
+      --guinness-ruby: #280B13;
+      --guinness-ruby-glow: rgba(98, 22, 42, 0.34);
+      --guinness-card: #210A11;
+      --guinness-border: rgba(236, 226, 208, 0.16);
+
+      --foam-top: #EDE4D3;
+      --foam-bottom: #DFD4BF;
+      --foam-ink: #231216;
+      --foam-muted: #593E44;
+      --foam-white: #F4ECE0;
+      --foam-sub: rgba(244, 236, 224, 0.78);
+
+      --orange-main: #D46A1E;
+      --orange-deep: #A94D0E;
+      --orange-soft: #FFF5DC;
+      --teal-dark: #155E63;
+      --teal-deep: #0E4347;
+      --teal-soft: #E5F1F2;
+
+      --btn-main: #B22826;
+      --btn-hover: #8F1E1C;
+      --cream: #FFFFFF;
+      --ink: #1F2422;
+      --muted: #5A615E;
+      --white: #FFFFFF;
+      --gold-soft: #FFF1B8;
+
+      --radius: 18px;
+      --page-max: 980px;
+      --fs-body: 0.98rem;
+      --fs-small: 0.86rem;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scrollbar-gutter: stable; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--guinness-bg);
+      background-image:
+        radial-gradient(ellipse 80% 48% at 50% 0%, var(--guinness-ruby-glow) 0%, transparent 72%),
+        linear-gradient(180deg, var(--guinness-ruby) 0%, var(--guinness-bg) 52%, #110508 100%);
+      color: var(--foam-white);
+      font-size: var(--fs-body);
+      line-height: 1.55;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+      text-wrap: pretty;
+    }
+
+    h1, h2, h3, p { orphans: 2; widows: 2; }
+    h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; line-height: 1.22; font-weight: 700; text-wrap: balance; }
+
+    .nowrap-keep { white-space: nowrap; }
+
+    .container {
+      width: 100%;
+      max-width: var(--page-max);
+      margin: 0 auto;
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+    @media (min-width: 640px) {
+      .container {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+      }
+    }
+
+    .enter-top {
+      background: linear-gradient(180deg, var(--foam-top) 0%, var(--foam-bottom) 100%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+      border-radius: 0 0 22px 22px;
+      padding: 0.95rem 1.25rem 1.05rem;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .enter-logo-link {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      text-decoration: none;
+    }
+
+    .enter-logo-img {
+      max-width: 340px;
+      max-height: 132px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    main {
+      flex: 1;
+      padding: 2rem 0 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .enter-hero {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 1.75rem;
+    }
+
+    .enter-hero h1 {
+      font-size: clamp(1.85rem, 5vw, 2.65rem);
+      color: var(--foam-white);
+      letter-spacing: -0.01em;
+      text-shadow: 0 2px 16px rgba(0, 0, 0, 0.45);
+    }
+
+    .choice-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.35rem;
+      align-items: stretch;
+    }
+    @media (min-width: 720px) {
+      .choice-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .choice-card {
+      background: var(--cream);
+      color: var(--ink);
+      border-radius: var(--radius);
+      padding: 1.5rem 1.35rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.15rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .choice-card--school {
+      border: 2px solid var(--orange-main);
+      border-top: 7px solid var(--orange-main);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.48), 0 0 0 1px rgba(212, 106, 30, 0.18);
+    }
+    .choice-card--school:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 22px 44px rgba(0, 0, 0, 0.56), 0 0 26px rgba(212, 106, 30, 0.26);
+    }
+
+    .choice-card--weiherhaus {
+      border: 2px solid var(--teal-dark);
+      border-top: 7px solid var(--teal-dark);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.48), 0 0 0 1px rgba(21, 94, 99, 0.2);
+    }
+    .choice-card--weiherhaus:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 22px 44px rgba(0, 0, 0, 0.56), 0 0 26px rgba(21, 94, 99, 0.3);
+    }
+
+    .choice-card h2 {
+      font-size: 1.38rem;
+      margin-top: 0.5rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .choice-card--school h2 { color: var(--orange-deep); }
+    .choice-card--weiherhaus h2 { color: var(--teal-deep); }
+
+    .choice-desc {
+      font-size: var(--fs-small);
+      color: var(--ink);
+      margin-bottom: 0.85rem;
+    }
+
+    .choice-btn {
+      width: 100%;
+      min-height: 48px;
+      border-radius: 11px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.74rem 1.1rem;
+      color: var(--white);
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .choice-btn--school { background: var(--btn-main); }
+    .choice-btn--school:hover { background: var(--btn-hover); }
+
+    .choice-btn--weiherhaus { background: var(--teal-dark); }
+    .choice-btn--weiherhaus:hover { background: var(--teal-deep); color: var(--gold-soft); }
+
+    .office-strip {
+      margin-top: 0.85rem;
+      background: var(--guinness-card);
+      border: 1px solid var(--guinness-border);
+      border-radius: 14px;
+      padding: 0.85rem 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.9rem;
+      flex-wrap: wrap;
+      text-align: center;
+      font-size: var(--fs-small);
+      color: var(--foam-sub);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .office-avatar-wrap {
+      position: relative;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.2rem;
+      flex-shrink: 0;
+    }
+
+    .office-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 20%;
+      border: 2px solid var(--foam-bottom);
+      flex-shrink: 0;
+    }
+
+    .office-info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.18rem;
+      align-items: center;
+    }
+    @media (min-width: 640px) {
+      .office-info {
+        align-items: flex-start;
+        text-align: left;
+      }
+    }
+
+    .office-title {
+      font-weight: 700;
+      color: var(--foam-white);
+    }
+
+    .office-channels {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 0.65rem;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .office-strip a {
+      color: var(--foam-white);
+      font-weight: 700;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(244, 236, 224, 0.38);
+    }
+    .office-strip a:hover {
+      border-bottom-color: var(--foam-white);
+    }
+
+    footer {
+      background: linear-gradient(180deg, var(--foam-top) 0%, var(--foam-bottom) 100%);
+      border-top: 1px solid rgba(255, 255, 255, 0.55);
+      border-radius: 20px 20px 0 0;
+      padding: 1.15rem 1rem 1.25rem;
+      text-align: center;
+      font-size: var(--fs-small);
+      color: var(--foam-ink);
+      margin-top: 1.75rem;
+      box-shadow: 0 -10px 26px rgba(0, 0, 0, 0.42);
+    }
+
+    footer a, footer button.footer-link-btn {
+      color: var(--foam-ink);
+      text-decoration: none;
+      font-weight: 700;
+      background: none;
+      border: none;
+      font: inherit;
+      cursor: pointer;
+      padding: 0;
+    }
+    footer a:hover, footer button.footer-link-btn:hover {
+      color: var(--btn-main);
+      text-decoration: underline;
+    }
+
+    .legal-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 140;
+      background: rgba(8, 3, 5, 0.82);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .legal-card {
+      width: 100%;
+      max-width: 640px;
+      max-height: 86vh;
+      overflow-y: auto;
+      background: var(--cream);
+      color: var(--ink);
+      border-radius: 18px;
+      padding: 1.5rem;
+      border-top: 6px solid var(--guinness-ruby);
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.55);
+    }
+    .legal-card h2 { color: var(--guinness-ruby); font-size: 1.35rem; margin-bottom: 0.65rem; }
+    .legal-card h3 { color: var(--ink); font-size: 1rem; margin: 1rem 0 0.35rem; }
+    .legal-card p { font-size: var(--fs-small); line-height: 1.55; margin-bottom: 0.55rem; }
+    .legal-close {
+      margin-top: 1rem;
+      width: 100%;
+      min-height: 44px;
+      border: none;
+      border-radius: 10px;
+      background: var(--btn-main);
+      color: var(--white);
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .legal-close:hover { background: var(--btn-hover); }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="enter-top">
+      <a href="index.html" class="enter-logo-link" aria-label="Theater Maskara Start">
+        <img src="maskara-logo-frei-gleich.png" alt="Theater Maskara Logo" class="enter-logo-img" onerror="this.style.display='none'">
+      </a>
+    </div>
+  </div>
+
+  <main class="container">
+    <section class="enter-hero">
+      <h1>Wo sehen wir uns?</h1>
+    </section>
+
+    <div class="choice-grid">
+      <article class="choice-card choice-card--school">
+        <div>
+          <h2>An Ihrer Schule oder Einrichtung</h2>
+          <p class="choice-desc">Wir nehmen alles mit und verwandeln Ihre Turnhalle in einen Theatersaal.</p>
+        </div>
+        <a href="schule.html" id="link-school" class="choice-btn choice-btn--school">Theater Maskara kommt zu uns</a>
+      </article>
+
+      <article class="choice-card choice-card--weiherhaus">
+        <div>
+          <h2>Im Weiherhaus Theater in Ortenburg</h2>
+          <p class="choice-desc">Ideal für einzelne Klassen, Vorschulen und kleinere Grundschulen. Bis zu 180 Kinder/Vorstellung</p>
+        </div>
+        <a href="boerse.html" id="link-weiherhaus" class="choice-btn choice-btn--weiherhaus">Wir kommen ins Weiherhaus Theater</a>
+      </article>
+    </div>
+
+    <div class="office-strip">
+      <div class="office-avatar-wrap">
+        <img src="norbert-profil.jpg" alt="Norbert Galiger" class="office-avatar" onerror="this.style.display='none'">
+      </div>
+      <div class="office-info">
+        <span class="office-title">Der direkte Weg ins Theaterbüro · Norbert Galiger</span>
+        <div class="office-channels">
+          <span>Mo–Fr 9–14 Uhr</span>
+          <span>·</span>
+          <a href="tel:+4985422415" class="nowrap-keep">08542 / 2415</a>
+          <span>·</span>
+          <a href="mailto:info@theater-maskara.de" class="nowrap-keep">info@theater-maskara.de</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="container">
+    <footer>
+      <p>
+        <a href="https://www.theater-maskara.de" target="_blank" rel="noopener">Theater Maskara</a> ·
+        <a href="https://www.weiherhaus-theater.de" target="_blank" rel="noopener">Weiherhaus Theater</a> ·
+        <button type="button" class="footer-link-btn" data-open-legal>Impressum &amp; Datenschutz</button>
+      </p>
+    </footer>
+  </div>
+
+  <div class="legal-modal hidden" id="legal-modal" role="dialog" aria-modal="true" aria-labelledby="legal-title">
+    <div class="legal-card">
+      <h2 id="legal-title">Impressum &amp; Datenschutz</h2>
+
+      <h3>Angaben gemäß § 5 DDG</h3>
+      <p>
+        <strong>Theater Maskara GbR</strong><br>
+        Hintermarkt 9 · 94496 Ortenburg<br>
+        Telefon: <span class="nowrap-keep">08542 / 2415</span> · E-Mail: <span class="nowrap-keep">info@theater-maskara.de</span>
+      </p>
+      <p>
+        <strong>Vertretungsberechtigte Gesellschafter:</strong> Floris Kahlert, Stefan Knoll, Moise Schmidt, Heribert Haider
+      </p>
+
+      <h3>Redaktionelle &amp; technische Betreuung</h3>
+      <p>
+        Verantwortlich für Gestaltung, technische Umsetzung und Pflege dieses Webangebots im Rahmen der Büro- und Buchungsarbeit für die Theater Maskara GbR: Norbert Galiger.
+      </p>
+
+      <h3>Datenschutz &amp; Hosting</h3>
+      <p>
+        Beim Aufruf der Website werden technisch erforderliche Verbindungsdaten (z. B. IP-Adresse, Zeitpunkt des Abrufs, Browserdaten) durch den Hosting-Anbieter verarbeitet, um den sicheren und zuverlässigen Betrieb der Seiten zu gewährleisten.
+      </p>
+      <p>
+        Wenn Sie über das Formular einen Termin oder Plätze anfragen oder einen Rückruf anfordern, werden Ihre Angaben (z. B. Ansprechpartner, Schule/Einrichtung/Gruppe, Ort, Kontaktdaten, Wunschtermine, Stückauswahl und Anmerkungen) ausschließlich zur Bearbeitung Ihrer Anfrage und Terminabstimmung verarbeitet. Die Formularübermittlung und Speicherung der Anfragen erfolgt über Netlify (Netlify, Inc.); eine Weitergabe an unbeteiligte Dritte findet nicht statt.
+      </p>
+
+      <h3>Cookies &amp; Tracking</h3>
+      <p>
+        Wir setzen auf dieser Seite weder Werbe- oder Tracking-Cookies noch Analyse-Tools ein. Ein Cookie-Banner ist dafür nicht erforderlich.
+      </p>
+
+      <h3>Ihre Rechte</h3>
+      <p>
+        Sie haben jederzeit das Recht auf Auskunft über die zu Ihrer Person gespeicherten Daten sowie auf Berichtigung, Löschung oder Einschränkung der Verarbeitung im Rahmen der gesetzlichen Vorschriften. Eine erteilte Erinnerung für das nächste Schuljahr können Sie jederzeit formlos widerrufen. Wenden Sie sich hierfür an <span class="nowrap-keep">info@theater-maskara.de</span> oder <span class="nowrap-keep">08542 / 2415</span>.
+      </p>
+      <button type="button" class="legal-close" id="legal-close">Schließen</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var search = window.location.search || '';
+      if (search) {
+        ['link-school'].forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el) el.href = 'schule.html' + search;
+        });
+      }
+
+      var modal = document.getElementById('legal-modal');
+      var closeBtn = document.getElementById('legal-close');
+
+      function openLegal() {
+        if (modal) modal.classList.remove('hidden');
+      }
+
+      function closeLegal() {
+        if (modal) modal.classList.add('hidden');
+      }
+
+      document.addEventListener('click', function (e) {
+        if (e.target.closest('[data-open-legal]')) {
+          e.preventDefault();
+          openLegal();
+        } else if (e.target.id === 'legal-modal' || e.target.closest('#legal-close')) {
+          closeLegal();
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeLegal();
+      });
+
+      if (closeBtn) closeBtn.addEventListener('click', closeLegal);
+    })();
+  </script>
+
+</body>
+</html>
+```[cite: 4]
+
+Passt die Anzeige im Rechner so für dich, oder möchtest du bei den Rabattzeilen noch eine bestimmte Formulierung ändern?
