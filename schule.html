@@ -34,6 +34,8 @@
       --info-ink: #472508;
       --info-radius: 12px;
       --info-shadow: 0 4px 12px rgba(169, 77, 14, 0.08);
+      --box-accent-bg: #FFE9BA;
+      --box-accent-shadow: 0 6px 16px rgba(169, 77, 14, 0.12);
       --fs-body: 0.96rem;
       --fs-small: 0.85rem;
       --fs-xs: 0.78rem;
@@ -546,6 +548,25 @@
       line-height: 1.55;
     }
 
+    .fruehbucher-banner {
+      margin-top: 0.85rem;
+      padding: 0.88rem 1rem;
+      background: var(--box-accent-bg);
+      border: 1.5px solid var(--orange-main);
+      border-left: 5px solid var(--orange-deep);
+      border-radius: var(--info-radius);
+      box-shadow: var(--box-accent-shadow);
+      font-size: var(--fs-small);
+      font-weight: 400;
+      color: var(--info-ink);
+      line-height: 1.55;
+    }
+
+    .fruehbucher-banner strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
     .btn-pick {
       width: 100%;
       min-height: 40px;
@@ -838,35 +859,6 @@
       line-height: 1.5;
     }
 
-    .fruehbucher-box {
-      margin-bottom: 0.9rem;
-      padding: 0.85rem 0.95rem;
-      background: var(--info-bg);
-      border: 1px solid var(--info-border);
-      border-left: 4px solid var(--orange-main);
-      border-radius: var(--info-radius);
-      box-shadow: var(--info-shadow);
-    }
-
-    .fruehbucher-row { display: flex; gap: 0.6rem; align-items: stretch; flex-wrap: wrap; }
-    .fruehbucher-row input[type="text"] { flex: 1 1 220px; }
-
-    .fruehbucher-status {
-      margin-top: 0;
-      font-size: var(--fs-small);
-      font-weight: 400;
-      color: var(--info-ink);
-      line-height: 1.48;
-    }
-
-    .fruehbucher-hint {
-      margin-top: 0.3rem;
-      font-size: var(--fs-xs);
-      font-weight: 400;
-      color: var(--info-ink);
-      line-height: 1.45;
-    }
-
     .price-split {
       display: grid;
       grid-template-columns: 1fr;
@@ -961,12 +953,12 @@
       align-items: center;
       gap: 0.75rem;
       margin: 0.95rem 0 1rem;
-      background: #FFE9BA;
+      background: var(--box-accent-bg);
       border: 1.5px solid var(--orange-main);
       border-left: 5px solid var(--orange-deep);
       padding: 0.88rem 1rem;
       border-radius: var(--info-radius);
-      box-shadow: 0 6px 16px rgba(169, 77, 14, 0.12);
+      box-shadow: var(--box-accent-shadow);
     }
     .checkbox-group input[type="checkbox"] {
       width: 22px;
@@ -992,10 +984,10 @@
       font-size: var(--fs-small);
       font-weight: 400;
       color: var(--info-ink);
-      background: #FFE9BA;
+      background: var(--box-accent-bg);
       border: 1.5px solid var(--orange-main);
       border-left: 5px solid var(--orange-deep);
-      box-shadow: 0 6px 16px rgba(169, 77, 14, 0.12);
+      box-shadow: var(--box-accent-shadow);
       padding: 0.85rem 1rem;
       border-radius: var(--info-radius);
       margin-bottom: 0.95rem;
@@ -1007,56 +999,6 @@
       flex-direction: column;
       align-items: center;
       gap: 0.25rem;
-    }
-    .avatar-placeholder-tag {
-      font-size: 0.66rem;
-      font-weight: 700;
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
-      color: var(--info-ink);
-      background: rgba(255, 255, 255, 0.72);
-      border: 1px dashed rgba(71, 37, 8, 0.35);
-      border-radius: 999px;
-      padding: 0.08rem 0.45rem;
-      line-height: 1.25;
-    }
-    .profile-placeholder-note {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-      margin-bottom: 0.85rem;
-      padding: 0.65rem 0.95rem;
-      background: var(--info-bg);
-      border: 1px dashed var(--info-border);
-      border-radius: var(--info-radius);
-      font-size: var(--fs-xs);
-      color: var(--info-ink);
-    }
-    .profile-placeholder-note-left {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-    }
-    .profile-placeholder-mini {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      object-fit: cover;
-      object-position: center 20%;
-      border: 1.5px solid var(--orange-main);
-      flex-shrink: 0;
-    }
-    .profile-placeholder-badge {
-      font-size: 0.68rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      padding: 0.14rem 0.5rem;
-      border-radius: 999px;
-      background: rgba(212, 106, 30, 0.14);
-      color: var(--orange-deep);
     }
 
     .contact-avatar {
@@ -1094,66 +1036,7 @@
         border-radius: 16px 16px 0 0;
         padding: 1.15rem 0.9rem 1.25rem;
       }
-      .contact-avatar-wrap {
-      position: relative;
-      flex-shrink: 0;
-      display: inline-flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 0.25rem;
-    }
-    .avatar-placeholder-tag {
-      font-size: 0.66rem;
-      font-weight: 700;
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
-      color: var(--info-ink);
-      background: rgba(255, 255, 255, 0.72);
-      border: 1px dashed rgba(71, 37, 8, 0.35);
-      border-radius: 999px;
-      padding: 0.08rem 0.45rem;
-      line-height: 1.25;
-    }
-    .profile-placeholder-note {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-      margin-bottom: 0.85rem;
-      padding: 0.65rem 0.95rem;
-      background: var(--info-bg);
-      border: 1px dashed var(--info-border);
-      border-radius: var(--info-radius);
-      font-size: var(--fs-xs);
-      color: var(--info-ink);
-    }
-    .profile-placeholder-note-left {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-    }
-    .profile-placeholder-mini {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      object-fit: cover;
-      object-position: center 20%;
-      border: 1.5px solid var(--orange-main);
-      flex-shrink: 0;
-    }
-    .profile-placeholder-badge {
-      font-size: 0.68rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      padding: 0.14rem 0.5rem;
-      border-radius: 999px;
-      background: rgba(212, 106, 30, 0.14);
-      color: var(--orange-deep);
-    }
-
-    .contact-avatar { width: 72px; height: 72px; }
+      .contact-avatar { width: 72px; height: 72px; }
     }
     footer a, footer button.footer-link-btn {
       color: var(--gold-soft);
@@ -1336,6 +1219,10 @@
       <p class="stuecke-common-note">
         <strong>Publikum:</strong> Märchen-Solostücke für Vorschule und Grundschule  <strong>·</strong>  Masken-Singspiel „Die Zauberflöte“ ab Grundschule bis Unter- und Mittelstufe.
       </p>
+
+      <div class="fruehbucher-banner hidden" id="fruehbucher-banner" aria-live="polite">
+        <strong>Frühbucher-Vorteil:</strong> Buchen Sie bis Pfingsten Theater Maskara fürs nächste Schuljahr und wir reduzieren den Endpreis um 61 €.
+      </div>
     </section>
 
     <section id="anfrage">
@@ -1432,10 +1319,6 @@
             </div>
           </div>
 
-          <div class="fruehbucher-box hidden" id="fruehbucher-box" aria-live="polite">
-            <div class="fruehbucher-status" id="fruehbucher-status"></div>
-          </div>
-
           <div class="two-col-row">
             <div class="form-group">
               <label for="schule">Schule / Einrichtung *</label>
@@ -1491,7 +1374,6 @@
             <label for="erinnerung">Im nächsten Schuljahr per E-Mail erinnern (jederzeit widerrufbar).</label>
           </div>
 
-
           <div class="contact-footer-note">
             <div class="contact-avatar-wrap">
               <img src="norbert-profil.jpg" alt="Norbert Galiger" class="contact-avatar" onerror="this.style.display='none'">
@@ -1503,7 +1385,7 @@
             </div>
           </div>
 
-<button type="submit" class="btn-primary" style="width:100%">Unverbindliche Anfrage senden</button>
+          <button type="submit" class="btn-primary" style="width:100%">Unverbindliche Anfrage senden</button>
         </form>
 
         <form id="form-rueckruf" name="rueckruf-anforderung" method="POST" action="/danke.html?typ=rueckruf" data-netlify="true" data-netlify-honeypot="bot-field" class="hidden">
@@ -1556,7 +1438,6 @@
             <textarea id="rr-anmerkungen" name="anmerkungen" disabled></textarea>
           </div>
 
-
           <div class="contact-footer-note">
             <div class="contact-avatar-wrap">
               <img src="norbert-profil.jpg" alt="Norbert Galiger" class="contact-avatar" onerror="this.style.display='none'">
@@ -1568,7 +1449,7 @@
             </div>
           </div>
 
-<button type="submit" class="btn-primary" style="width:100%">Rückruf anfordern</button>
+          <button type="submit" class="btn-primary" style="width:100%">Rückruf anfordern</button>
         </form>
       </div>
     </section>
@@ -1670,6 +1551,7 @@
       });
 
       var now = new Date();
+      var todayMid = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12, 0, 0);
       var todayStr = now.getFullYear() + '-' +
         String(now.getMonth() + 1).padStart(2, '0') + '-' +
         String(now.getDate()).padStart(2, '0');
@@ -1682,18 +1564,18 @@
       if (rrDatumEl) rrDatumEl.min = todayStr;
 
       var FRUEHBUCHER_NACHLASS = 61;
-      var fbBoxEl = document.getElementById('fruehbucher-box');
-      var fbStatusEl = document.getElementById('fruehbucher-status');
+      var fbBannerEl = document.getElementById('fruehbucher-banner');
       var fbHiddenInput = document.getElementById('calc-fruehbucher-rechnung-input');
       var rrFbHiddenInput = document.getElementById('rr-fruehbucher-rechnung-input');
       var fbSubEl = document.getElementById('row-fruehbucher-sub');
 
-      // Offizielle bayerische Ferien (erster Sommerferientag bis letzter Pfingstferientag)
-      // Schlüssel = Schuljahr-Startjahr (z. B. 2027 für Schuljahr 2027/28)
-      var BAYERN_FRUEHBUCHER_FENSTER = {
-        2027: { start: '2026-08-03', end: '2027-05-28' },
-        2028: { start: '2027-08-02', end: '2028-06-16' },
-        2029: { start: '2028-07-31', end: '2029-06-01' }
+      // Bayern: Beginn der Sommerferien bis Ende der Pfingstferien
+      // Schlüssel = Jahr der jeweiligen Sommer-/Pfingstferien
+      var BAYERN_FERIEN_FENSTER = {
+        2026: { sommerStart: '2026-08-03', pfingstEnde: '2026-06-05' },
+        2027: { sommerStart: '2027-08-02', pfingstEnde: '2027-05-28' },
+        2028: { sommerStart: '2028-07-31', pfingstEnde: '2028-06-16' },
+        2029: { sommerStart: '2028-07-31', pfingstEnde: '2029-06-01' }
       };
 
       function parseIsoMidday(isoStr) {
@@ -1720,20 +1602,36 @@
         return new Date(year, month - 1, day, 12, 0, 0);
       }
 
-      function getFensterForTargetSchoolYear(targetSyStart) {
-        if (BAYERN_FRUEHBUCHER_FENSTER[targetSyStart]) {
-          return {
-            startDate: parseIsoMidday(BAYERN_FRUEHBUCHER_FENSTER[targetSyStart].start),
-            endDate: parseIsoMidday(BAYERN_FRUEHBUCHER_FENSTER[targetSyStart].end)
-          };
+      function getSommerStartForYear(year) {
+        if (BAYERN_FERIEN_FENSTER[year] && BAYERN_FERIEN_FENSTER[year].sommerStart) {
+          return parseIsoMidday(BAYERN_FERIEN_FENSTER[year].sommerStart);
         }
-        var startFallback = new Date(targetSyStart - 1, 7, 1, 12, 0, 0);
-        var easter = getEasterSunday(targetSyStart);
+        return new Date(year, 7, 1, 12, 0, 0);
+      }
+
+      function getPfingstEndeForYear(year) {
+        if (BAYERN_FERIEN_FENSTER[year] && BAYERN_FERIEN_FENSTER[year].pfingstEnde) {
+          return parseIsoMidday(BAYERN_FERIEN_FENSTER[year].pfingstEnde);
+        }
+        var easter = getEasterSunday(year);
         var pentecostMonday = new Date(easter.getTime());
         pentecostMonday.setDate(pentecostMonday.getDate() + 50);
         var endFallback = new Date(pentecostMonday.getTime());
         endFallback.setDate(endFallback.getDate() + 12);
-        return { startDate: startFallback, endDate: endFallback };
+        return endFallback;
+      }
+
+      function isImFruehbucherZeitraum(dateObj) {
+        var y = dateObj.getFullYear();
+        var sommerStartDiesesJahr = getSommerStartForYear(y);
+        var pfingstEndeDiesesJahr = getPfingstEndeForYear(y);
+        var sommerStartVorjahr = getSommerStartForYear(y - 1);
+        var pfingstEndeNaechstesJahr = getPfingstEndeForYear(y + 1);
+
+        var inAktuellemZyklus = dateObj >= sommerStartDiesesJahr && dateObj <= pfingstEndeNaechstesJahr;
+        var inVorherigemZyklus = dateObj >= sommerStartVorjahr && dateObj <= pfingstEndeDiesesJahr;
+
+        return inAktuellemZyklus || inVorherigemZyklus;
       }
 
       function getSchuljahrStartJahr(dateObj) {
@@ -1741,65 +1639,29 @@
         return m >= 9 ? dateObj.getFullYear() : (dateObj.getFullYear() - 1);
       }
 
-      function evaluateFruehbucher(dateValue) {
-        var todayMid = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12, 0, 0);
-        var currentSyStart = getSchuljahrStartJahr(todayMid);
-        var nextSyStart = currentSyStart + 1;
-        var nextSyLabel = nextSyStart + '/' + String(nextSyStart + 1).slice(-2);
-
-        if (!dateValue) {
-          return {
-            hasDate: false,
-            applies: false,
-            targetSyLabel: '',
-            nextSyLabel: nextSyLabel
-          };
-        }
-
+      function isWunschterminImNaechstenSchuljahr(dateValue) {
+        if (!dateValue) return false;
         var targetDate = parseIsoMidday(dateValue);
-        if (!targetDate) {
-          return {
-            hasDate: false,
-            applies: false,
-            targetSyLabel: '',
-            nextSyLabel: nextSyLabel
-          };
-        }
-
-        var targetSyStart = getSchuljahrStartJahr(targetDate);
-        var isNextSchoolYear = targetSyStart === nextSyStart;
-        var fenster = getFensterForTargetSchoolYear(targetSyStart);
-        var bookingInWindow = todayMid >= fenster.startDate && todayMid <= fenster.endDate;
-
-        return {
-          hasDate: true,
-          applies: isNextSchoolYear && bookingInWindow,
-          isNextSchoolYear: isNextSchoolYear,
-          bookingInWindow: bookingInWindow,
-          targetSyLabel: targetSyStart + '/' + String(targetSyStart + 1).slice(-2),
-          nextSyLabel: nextSyLabel
-        };
+        if (!targetDate) return false;
+        return getSchuljahrStartJahr(targetDate) === (getSchuljahrStartJahr(todayMid) + 1);
       }
 
-      function syncFruehbucherStatus(fbEval) {
-        var statusText = fbEval.applies
-          ? ('Frühbucher-Bonus (-61 €) für Schuljahr ' + fbEval.targetSyLabel)
-          : 'Kein Frühbucher-Bonus';
+      var fruehbucherAktivHeute = isImFruehbucherZeitraum(todayMid);
+      var nextSyStart = getSchuljahrStartJahr(todayMid) + 1;
+      var nextSyLabel = nextSyStart + '/' + String(nextSyStart + 1).slice(-2);
+
+      function syncFruehbucherAnzeige(abzugAktiv) {
+        if (fbBannerEl) {
+          fbBannerEl.classList.toggle('hidden', !fruehbucherAktivHeute);
+        }
+        if (fbSubEl) {
+          fbSubEl.textContent = 'nächstes Schuljahr (' + nextSyLabel + ')';
+        }
+        var statusText = abzugAktiv
+          ? ('Frühbucher-Bonus (-61 €) für Schuljahr ' + nextSyLabel)
+          : (fruehbucherAktivHeute ? ('Frühbucher-Zeitraum aktiv (gilt für Schuljahr ' + nextSyLabel + ')') : 'Kein Frühbucher-Bonus');
         if (fbHiddenInput) fbHiddenInput.value = statusText;
         if (rrFbHiddenInput) rrFbHiddenInput.value = statusText;
-        if (fbSubEl) {
-          fbSubEl.textContent = 'Schuljahr ' + (fbEval.targetSyLabel || fbEval.nextSyLabel);
-        }
-        if (!fbBoxEl || !fbStatusEl) return;
-
-        if (!fbEval.hasDate || !fbEval.applies) {
-          fbBoxEl.classList.add('hidden');
-          fbStatusEl.innerHTML = '';
-          return;
-        }
-
-        fbBoxEl.classList.remove('hidden');
-        fbStatusEl.innerHTML = '<strong>Frühbucher-Bonus aktiv (−61 €)</strong> für Ihren Wunschtermin im Schuljahr ' + fbEval.targetSyLabel + '. Kombinierbar mit den 50 € in den Aktionsmonaten.';
       }
 
       var track = document.getElementById('slide-track');
@@ -2050,8 +1912,9 @@
       }
 
       function calcPrice() {
-        var fbEval = evaluateFruehbucher(wunschdatum1El ? wunschdatum1El.value : '');
-        syncFruehbucherStatus(fbEval);
+        var hasFruehbucher = fruehbucherAktivHeute &&
+          (wunschdatum1El ? isWunschterminImNaechstenSchuljahr(wunschdatum1El.value) : false);
+        syncFruehbucherAnzeige(hasFruehbucher);
 
         var kinderEl = document.getElementById('kinder');
         var vorstEl = document.getElementById('vorstellungen');
@@ -2084,7 +1947,6 @@
 
         var vorst = vorstEl ? parseInt(vorstEl.value, 10) : 1;
         var hasAktion = wunschdatum1El ? isAktionsmonat(wunschdatum1El.value) : false;
-        var hasFruehbucher = Boolean(fbEval && fbEval.applies);
 
         if (infoZweiteEl) {
           infoZweiteEl.innerHTML = rawKinder >= 251
@@ -2094,7 +1956,10 @@
 
         if (!selectedType || !rawKinder || rawKinder < 1) {
           if (discountWrapEl) discountWrapEl.classList.add('hidden');
-          if (fbWrapEl) fbWrapEl.classList.add('hidden');
+          if (fbWrapEl) {
+            fbWrapEl.classList.toggle('hidden', !hasFruehbucher);
+            if (fbValEl) fbValEl.textContent = '−' + FRUEHBUCHER_NACHLASS + ' €';
+          }
           clearHiddenPriceFields();
 
           if (!selectedType) {
@@ -2136,7 +2001,8 @@
           [perChildEl, groupPriceEl, totalEl].forEach(function (el) { el.textContent = '— €'; });
           surchargeEl.textContent = '—';
           discountWrapEl.classList.add('hidden');
-          fbWrapEl.classList.add('hidden');
+          fbWrapEl.classList.toggle('hidden', !hasFruehbucher);
+          if (fbValEl) fbValEl.textContent = '−' + FRUEHBUCHER_NACHLASS + ' €';
           hinweisEl.innerHTML = '<strong>Ab 501 Kindern planen wir persönlich:</strong> Bitte rufen Sie uns an unter <a href="tel:+4985422415">08542 / 2415</a>.';
           hinweisEl.classList.remove('hidden');
           return;
@@ -2177,7 +2043,8 @@
         var hints = [];
         var preisT2 = null;
         if (wunschdatum2El && wunschdatum2El.value) {
-          var rabatt2 = (isAktionsmonat(wunschdatum2El.value) ? 50 : 0) + (evaluateFruehbucher(wunschdatum2El.value).applies ? FRUEHBUCHER_NACHLASS : 0);
+          var fb2 = fruehbucherAktivHeute && isWunschterminImNaechstenSchuljahr(wunschdatum2El.value);
+          var rabatt2 = (isAktionsmonat(wunschdatum2El.value) ? 50 : 0) + (fb2 ? FRUEHBUCHER_NACHLASS : 0);
           var betrag2 = zwischensumme - Math.min(rabatt2, zwischensumme);
           if (betrag2 !== gesamt) {
             preisT2 = betrag2;
@@ -2225,7 +2092,7 @@
         if (gInput) gInput.value = gruppenpreisGerundet + ' €';
         if (aInput) aInput.value = aufschlagGerundet + ' €';
         if (rInput) rInput.value = rabattAktion > 0 ? ('-' + rabattAktion + ' €') : '0 €';
-        if (fInput) fInput.value = rabattFruehbucher > 0 ? ('-' + rabattFruehbucher + ' € (Schuljahr ' + fbEval.targetSyLabel + ')') : '0 €';
+        if (fInput) fInput.value = rabattFruehbucher > 0 ? ('-' + rabattFruehbucher + ' €') : '0 €';
         if (sInput) {
           var teile = [isMindestgage ? 'Mindestgage' : (vorst === 2 ? '2 Vorstellungen' : '1 Vorstellung')];
           if (rabattAktion > 0) teile.push('Aktionsmonat (-' + rabattAktion + ' €)');
@@ -2328,7 +2195,7 @@
       var formAnfrage = document.getElementById('form-anfrage');
       if (formAnfrage) {
         formAnfrage.addEventListener('submit', function (e) {
-          syncFruehbucherStatus(evaluateFruehbucher(wunschdatum1El ? wunschdatum1El.value : ''));
+          calcPrice();
           if (!selectedType) {
             e.preventDefault();
             var hinweisEl = document.getElementById('hinweis');
@@ -2398,6 +2265,8 @@
           );
         }
       });
+
+      calcPrice();
     })();
   </script>
 
